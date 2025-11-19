@@ -1,0 +1,66 @@
+﻿@model WebApplicationAnalistaProgramador.Models.Trabajador
+
+@{
+    var tiposDocumento = ViewBag.TiposDocumento as List<string>;
+    var sexos = ViewBag.Sexos as List<(string Valor, string Texto)>;
+}
+
+<div class="mb-3">
+    <label asp-for="Nombres" class="form-label"></label>
+    <input asp-for="Nombres" class="form-control" />
+    <span asp-validation-for="Nombres" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Apellidos" class="form-label"></label>
+    <input asp-for="Apellidos" class="form-control" />
+    <span asp-validation-for="Apellidos" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="TipoDocumento" class="form-label"></label>
+    <select asp-for="TipoDocumento" class="form-select">
+        <option value="">-- Seleccione --</option>
+        @foreach (var td in tiposDocumento)
+        {
+            <option value="@td">@td</option>
+        }
+    </select>
+    <span asp-validation-for="TipoDocumento" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="NumeroDocumento" class="form-label"></label>
+    <input asp-for="NumeroDocumento" class="form-control" />
+    <span asp-validation-for="NumeroDocumento" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Sexo" class="form-label"></label>
+    <select asp-for="Sexo" class="form-select">
+        <option value="">-- Seleccione --</option>
+        @foreach (var s in sexos)
+        {
+            <option value="@s.Valor">@s.Texto</option>
+        }
+    </select>
+    <span asp-validation-for="Sexo" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="FechaNacimiento" class="form-label"></label>
+    <input asp-for="FechaNacimiento" class="form-control" type="date" />
+    <span asp-validation-for="FechaNacimiento" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="FotoUrl" class="form-label"></label>
+    <input asp-for="FotoUrl" class="form-control" />
+    <span asp-validation-for="FotoUrl" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Direccion" class="form-label"></label>
+    <input asp-for="Direccion" class="form-control" />
+    <span asp-validation-for="Direccion" class="text-danger"></span>
+</div>

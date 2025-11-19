@@ -1,0 +1,91 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+.page-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.card-elevated {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.14);
+}
+
+.page-header {
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    border-radius: 18px;
+    padding: 24px 28px;
+    color: #fff;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+.page-title {
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.page-subtitle {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.fade-in-up {
+    animation: fadeInUp .6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.table-hover tbody tr {
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+    .table-hover tbody tr:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(15, 23, 42, 0.14);
+    }
+
+.btn-pill {
+    border-radius: 999px;
+    padding-inline: 18px;
+}
+
+.badge-soft {
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+}
